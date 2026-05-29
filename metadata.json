@@ -1,0 +1,8 @@
+{
+  "name": "Alvin Lepardo - Portfolio & AI Assistant",
+  "description": "Personal portfolio website and interactive Gemini AI Representative assistant of Alvin Manahan Lepardo",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
